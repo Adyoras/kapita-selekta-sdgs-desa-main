@@ -4,10 +4,10 @@ Letakkan produk di sini atau cantumkan alamat repositori publik pada tabel berik
 
 | Komponen | Isian |
 | --- | --- |
-| Produk dan versi | [nama dan versi yang diserahkan] |
-| Lokasi produk atau kode sumber | [jalur berkas atau URL] |
-| Akses produk | [URL aplikasi atau cara membuka produk] |
-| Petunjuk instalasi jika diperlukan | [prasyarat dan langkah instalasi] |
-| Video demonstrasi | [URL publik] |
+| Produk dan versi | Alat Pencacah Sampah Organik |
+| Lokasi produk atau kode sumber | Alat Fisik |
+| Akses produk | Alat fisik |
+| Petunjuk instalasi jika diperlukan | Penjelasan di User Guide |
+| Video demonstrasi | https://youtube.com/shorts/BeOWN9rmooc?si=_Mhz_PPTIGeCWvAp |
 
 Gunakan data contoh untuk demonstrasi. Jangan sertakan kredensial atau berkas konfigurasi rahasia.
