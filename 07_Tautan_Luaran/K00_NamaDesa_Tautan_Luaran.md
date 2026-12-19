@@ -6,10 +6,8 @@ Ganti setiap isian dengan URL lengkap yang dapat dibuka tanpa masuk akun. Jika a
 
 | Luaran | URL publik | Status dan tanggal pemeriksaan |
 | --- | --- | --- |
-| Folder GitHub kelompok | [URL] | [isi] |
-| Produk atau repositori | [URL] | [isi] |
-| Video demonstrasi produk | [URL] | [isi] |
-| Artikel media massa | [URL] | [isi] |
-| Artikel ilmiah (opsional) | [URL jika tersedia] | [isi] |
+| Folder GitHub kelompok | https://github.com/Adyoras/kapita-selekta-sdgs-desa-main
+| Video demonstrasi produk | https://youtube.com/shorts/BeOWN9rmooc?si=_Mhz_PPTIGeCWvAp
+| Artikel media massa | https://www.kompasiana.com/041_adityadhaniputra1308/6ae48e1034777c6fc05a6896/mahasiswa-itera-rancang-mesin-pencacah-sampah-organik
 
 Buka setiap tautan dari jendela privat dan pastikan isinya sesuai. Kirim tautan logbook individu melalui formulir yang ditetapkan pengampu.
